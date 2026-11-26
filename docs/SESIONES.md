@@ -4,6 +4,33 @@ Formato definido en `MANTENIMIENTO.md`. Más reciente arriba.
 
 ---
 
+## Sesión 2026-11-26 — La pantalla de rescate lleva sola al inicio
+
+### Estado al inicio
+Ale abrió la app desde el ícono, con el Wi-Fi de casa, y vio una sola vez el
+cartel «Esta pantalla no está en el celular». No se pudo repetir.
+
+### Lo que se hizo
+Diagnóstico: probable reapertura de la última pantalla (que solo anda con
+internet) más un microcorte del Wi-Fi. La pantalla de rescate ahora salta sola
+al inicio, sin aviso; el cartel queda solo si falta el inicio mismo. Probado en
+la versión de producción con el servidor apagado, en los dos casos.
+
+### Decisiones tomadas
+Decisión 085: sin aviso; cartel solo si no hay inicio guardado; el botón pasa a
+«Probar de nuevo».
+
+### Documentos actualizados
+AGENTS (Navegar sin señal); decisión 085; SESIONES.
+
+### Deuda o inconsistencias detectadas
+Ninguna.
+
+### Pendientes para la próxima
+Probarlo en el celular real en modo avión. Sin publicar hasta que Ale lo pida.
+
+---
+
 ## Sesión 2026-11-18 — Autoría correcta sin buscar en otros niveles
 
 ### Estado al inicio

@@ -429,10 +429,17 @@ blanco**.
 
 - **Todo link entre pantallas usa la pieza compartida de navegación**, nunca un
   link pelado. Sin eso, la app queda en blanco en modo avión.
-  - **Una sola excepción, a propósito:** el botón «Ir al inicio» de la pantalla
-    de rescate. Ahí lo que está dibujado no corresponde a la dirección que se
-    pidió, así que la navegación interna no tiene de dónde agarrarse; un pedido
-    nuevo, en cambio, lo contesta lo guardado en el celular.
+  - **Una sola excepción, a propósito:** el botón «Probar de nuevo» de la
+    pantalla de rescate. Ahí lo que está dibujado no corresponde a la dirección
+    que se pidió, así que la navegación interna no tiene de dónde agarrarse; un
+    pedido nuevo, en cambio, vuelve a probar.
+- **La pantalla de rescate no se muestra: lleva sola al inicio.** Cuando se pide
+  una pantalla que no está guardada y la red no contesta (sin señal, o un
+  microcorte del Wi-Fi justo al abrir), la app va al instante al inicio, sin
+  aviso: el usuario no se tiene que enterar de nada. Su cartel aparece solo si
+  lo que faltó es el inicio mismo (la app nunca se abrió con señal o el celular
+  borró lo guardado), y pide abrir la app una vez con señal. Decisión de Ale,
+  2026-11-26.
 - **Con señal no cambia nada.** El único costo, sin señal, es perder la animación.
 - **Nunca borrar en masa lo que el navegador tiene guardado.** Si una pantalla
   tiene que salir siempre fresca, se configura así de entrada; no se limpia todo
