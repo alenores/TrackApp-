@@ -18,7 +18,7 @@ la versión de producción con el servidor apagado, en los dos casos.
 
 ### Decisiones tomadas
 Decisión 085: sin aviso; cartel solo si no hay inicio guardado; el botón pasa a
-«Probar de nuevo».
+«Probar de nuevo». Ale aprobó expresamente publicarlo en producción.
 
 ### Documentos actualizados
 AGENTS (Navegar sin señal); decisión 085; SESIONES.
@@ -27,7 +27,7 @@ AGENTS (Navegar sin señal); decisión 085; SESIONES.
 Ninguna.
 
 ### Pendientes para la próxima
-Probarlo en el celular real en modo avión. Sin publicar hasta que Ale lo pida.
+Probarlo en el celular real en modo avión.
 
 ---
 
